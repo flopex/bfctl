@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.Python
+.DS_Store
+*.log
+.bfctl/
+docs/
+
+# Real device dumps/backups — never commit your own flight controller configs.
+configs/*.txt
+!configs/.gitkeep
